@@ -1,0 +1,7 @@
+cd /home/ubuntu/mc-mod-hub-web
+git init
+git add .
+git commit -m "MC Mod Hub - Initial commit"
+git remote add origin https://github.com/Josuesantos4434/mc-mod-hub-web.git
+git branch -M main
+git push -u origin main
